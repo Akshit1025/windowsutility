@@ -43,8 +43,7 @@ pub fn log_directory() -> PathBuf {
             return dir;
         }
     }
-    if let Some(project) =
-        directories::ProjectDirs::from("com", "akshitthecoder", "WindowsUtility")
+    if let Some(project) = directories::ProjectDirs::from("com", "akshitthecoder", "WindowsUtility")
     {
         let dir = project.data_local_dir().join("logs");
         if std::fs::create_dir_all(&dir).is_ok() {

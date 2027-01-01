@@ -14,8 +14,7 @@ use crate::{
 /// Repository slug for release lookups.
 pub const REPO: &str = "Akshit1025/windowsutility";
 
-const API_URL: &str =
-    "https://api.github.com/repos/Akshit1025/windowsutility/releases?per_page=10";
+const API_URL: &str = "https://api.github.com/repos/Akshit1025/windowsutility/releases?per_page=10";
 
 /// HTTP release source. No network access happens until `latest()` is called.
 pub struct GithubSource {
