@@ -1,4 +1,4 @@
-# Copyright 2026 Tahsan Ahmed Rafat and contributors
+# Copyright 2026 Akshit Gupta
 # SPDX-License-Identifier: Apache-2.0
 #
 # Fails if a tracked source/data folder is missing its README.txt.
